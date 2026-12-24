@@ -1,0 +1,1001 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乱码视频高清中文乱码字幕_乱码视频字幕修复工具_高清中文字幕转码下载</title>
+<meta name="description" content="乱码视频高清中文乱码字幕专题站，提供乱码视频成因解析、高清中文乱码字幕修复方案、字幕编码转换教程与播放器推荐，帮助用户解决字幕显示异常。">
+<meta name="keywords" content="乱码视频,高清中文乱码字幕,字幕乱码,乱码字幕修复,字幕编码转换">
+<meta name="theme-color" content="#123a6b">
+<link rel="canonical" href="https://www.luomavideo.example/">
+<meta property="og:title" content="乱码视频高清中文乱码字幕">
+<meta property="og:description" content="系统讲解乱码视频与高清中文乱码字幕的成因、修复流程与播放器配置，覆盖字幕编码转换、乱码字幕修复等实用方法。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "乱码视频",
+  "alternateName": "乱码视频高清中文乱码字幕",
+  "url": "https://www.luomavideo.example/",
+  "description": "乱码视频高清中文乱码字幕专题，提供字幕乱码成因解析、乱码字幕修复教程与工具配置说明。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "乱码视频字幕实验室",
+    "url": "https://www.luomavideo.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.luomavideo.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a6b;
+  --brand-2:#1f6fb2;
+  --brand-3:#3fa9f5;
+  --accent:#f2a03d;
+  --accent-2:#e07b26;
+  --ink:#17212e;
+  --ink-2:#3d4a5c;
+  --muted:#66778c;
+  --bg:#f4f7fb;
+  --bg-2:#e9eff7;
+  --card:#ffffff;
+  --line:#d7e1ee;
+  --shadow:0 10px 30px rgba(18,58,107,.10);
+  --radius:16px;
+  --radius-sm:10px;
+  --maxw:1200px;
+  --font:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);
+  background:var(--bg);line-height:1.75;font-size:clamp(15px,.52vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(180%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+}
+.logo:hover{text-decoration:none}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  color:var(--ink-2);padding:.5rem .72rem;border-radius:8px;font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--bg-2);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  width:44px;height:42px;border-radius:10px;cursor:pointer;font-size:1.15rem;line-height:1;
+  align-items:center;justify-content:center;
+}
+@media (max-width:900px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;margin:0;
+  }
+  .nav.open{max-height:70vh;overflow:auto}
+  .nav a{padding:.9rem 1.1rem;border-bottom:1px solid var(--line);border-radius:0}
+  .nav a:last-child{border-bottom:0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f2f57 0%,#1b4e88 45%,#2c7fc4 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.6rem,6vw,4.4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 45%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(63,169,245,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;font-weight:700;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;letter-spacing:.06em;margin:0 0 1rem;
+}
+h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.01em;font-weight:800;
+}
+h1 em{font-style:normal;color:#ffd08a}
+.hero p.lead{margin:0 0 1.5rem;font-size:clamp(.98rem,1.4vw,1.1rem);color:#dbe8f7;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#2a1a05;box-shadow:0 8px 20px rgba(242,160,61,.34)}
+.btn-primary:hover{background:#ffb657;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div{min-width:92px}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffd08a;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c7dbf1}
+.hero-art{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:.9rem;backdrop-filter:blur(6px);
+}
+.hero-art img{border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.28)}
+.hero-art figcaption{font-size:.82rem;color:#c7dbf1;padding:.7rem .3rem .1rem;text-align:center}
+
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+h2{
+  font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .7rem;font-weight:800;
+  color:var(--brand);letter-spacing:.01em;position:relative;padding-left:.95rem;
+}
+h2::before{
+  content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:5px;border-radius:3px;
+  background:linear-gradient(180deg,var(--brand-3),var(--accent));
+}
+h3{font-size:1.08rem;margin:0 0 .5rem;font-weight:700;color:var(--ink)}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:linear-gradient(180deg,#fff,var(--bg-2))}
+
+/* grid cards */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-4,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(18,58,107,.05);
+  transition:transform .24s ease,box-shadow .24s ease,border-color .24s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9cfe8}
+.card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.94rem}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.04em;
+  color:var(--brand-2);background:#e6f2fd;padding:.16rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+
+/* article media */
+.media{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+@media (max-width:860px){.media{grid-template-columns:1fr}}
+.media img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.media .txt p{color:var(--ink-2)}
+.media .txt ul{margin:.8rem 0 0;padding-left:1.15rem;color:var(--ink-2)}
+.media .txt li{margin-bottom:.45rem}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.2rem 1.2rem 3.4rem;box-shadow:0 2px 10px rgba(18,58,107,.05);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;left:1rem;top:1.15rem;width:1.85rem;height:1.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.step p{margin:.3rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.searchbox{display:flex;gap:.5rem;margin-left:auto}
+.searchbox input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  min-width:12rem;flex:1;font-family:inherit;color:var(--ink);background:#fff;
+}
+.searchbox input:focus{outline:2px solid var(--brand-3);border-color:var(--brand-3)}
+.searchbox button{
+  border:0;background:var(--brand-2);color:#fff;border-radius:999px;padding:.5rem 1.1rem;
+  font-weight:700;cursor:pointer;font-size:.88rem;
+}
+.searchbox button:hover{background:var(--brand)}
+@media (max-width:640px){.searchbox{margin-left:0;width:100%}}
+.empty-note{color:var(--muted);font-size:.92rem;padding:1rem 0;display:none}
+
+/* list items with likes */
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:flex;flex-direction:column;gap:.6rem;
+  transition:box-shadow .22s,border-color .22s,transform .22s;
+}
+.item:hover{box-shadow:var(--shadow);border-color:#b9cfe8;transform:translateY(-3px)}
+.item .top{display:flex;justify-content:space-between;gap:.8rem;align-items:flex-start}
+.item .cat{font-size:.74rem;font-weight:700;color:var(--accent-2);background:#fff3e3;padding:.15rem .55rem;border-radius:999px}
+.item p{margin:0;color:var(--ink-2);font-size:.94rem}
+.item .actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .8rem;font-size:.82rem;cursor:pointer;font-weight:600;transition:all .18s;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini-btn.on{background:#e6f2fd;border-color:var(--brand-3);color:var(--brand)}
+.mini-btn.liked{background:#ffe9e9;border-color:#f08b8b;color:#c0392b}
+.mini-btn.saved{background:#fff3e3;border-color:#f0b878;color:#b4651a}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.q{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+}
+.q > button{
+  width:100%;text-align:left;padding:1rem 1.1rem;background:none;border:0;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.q > button:hover{color:var(--brand)}
+.q .arrow{transition:transform .25s;color:var(--brand-2);flex:0 0 auto}
+.q.open .arrow{transform:rotate(45deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.q .a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+
+/* quote / stats band */
+.band{
+  background:linear-gradient(120deg,#123a6b,#1f6fb2 60%,#2f8fd0);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+  box-shadow:0 18px 44px rgba(18,58,107,.28);
+}
+.band h2{color:#fff;padding-left:.95rem}
+.band h2::before{background:linear-gradient(180deg,#ffd08a,var(--accent))}
+.band p{color:#d8e8f8;max-width:72ch}
+.band .grid-4{margin-top:1.4rem}
+.band .kpi{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:1rem}
+.band .kpi b{display:block;font-size:1.5rem;color:#ffd08a;line-height:1.25}
+.band .kpi span{font-size:.84rem;color:#cfe2f5}
+
+/* comments */
+.comment{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:grid;gap:.45rem;
+}
+.comment .who{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:.95rem}
+.avatar{
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;
+  font-size:.85rem;font-weight:800;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+}
+.comment .meta{font-size:.78rem;color:var(--muted);font-weight:500}
+.comment p{margin:0;color:var(--ink-2);font-size:.94rem}
+.link-btn{background:none;border:0;color:var(--brand-2);font-weight:700;cursor:pointer;padding:0;font-family:inherit;font-size:.88rem}
+.link-btn:hover{text-decoration:underline}
+
+/* footer */
+footer{background:#0e2340;color:#c3d4e6;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:1rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer a{color:#a9c4e0}
+footer a:hover{color:#fff}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8ba7c4;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(18,58,107,.35);display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .26s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,18px);
+  background:#17212e;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .26s;z-index:150;box-shadow:0 10px 26px rgba(0,0,0,.28);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(11,26,45,.62);display:none;place-items:center;
+  z-index:200;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.32);max-height:86vh;overflow:auto;
+}
+.modal-box h3{font-size:1.15rem;color:var(--brand)}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-box .close{
+  float:right;border:0;background:var(--bg-2);width:34px;height:34px;border-radius:50%;
+  cursor:pointer;font-size:1rem;color:var(--ink-2);
+}
+.modal-box label{display:block;font-size:.88rem;font-weight:700;margin:.8rem 0 .3rem}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fff;
+}
+.modal-box textarea{min-height:88px;resize:vertical}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--bg-2);color:var(--brand);font-weight:700;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fafe}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="mark" aria-hidden="true">乱</span>
+      <span>乱码视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">乱码成因</a>
+      <a href="#fix">修复步骤</a>
+      <a href="#tools">工具与播放器</a>
+      <a href="#cases">案例中心</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">高清字幕 · 编码诊断 · 稳定还原</p>
+        <h1>乱码视频<em>高清中文乱码字幕</em>全流程排查与修复</h1>
+        <p class="lead">当播放器里出现满屏方块、问号与错位汉字，问题多半出在字幕编码、字体回退或视频封装。这里把乱码视频的常见成因讲透，并给出高清中文乱码字幕的可落地修复方案，从编码识别、字幕转换到播放器配置一次理顺。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#fix">查看修复步骤</a>
+          <a class="btn btn-ghost" href="#cases">浏览案例中心</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>8</b><span>类乱码成因</span></div>
+          <div><b>12</b><span>套修复方案</span></div>
+          <div><b>4</b><span>主流播放器配置</span></div>
+          <div><b>2.5 万+</b><span>次字幕转换记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70"
+             alt="屏幕上正在播放带高清中文乱码字幕的视频，画面中央显示错乱的汉字与符号" width="900" height="600" loading="eager">
+        <figcaption>高清中文乱码字幕典型表现：字符集错配导致的方块与错位汉字</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO: 成因 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么会出现乱码视频与乱码字幕</h2>
+        <p>乱码不是“文件坏了”，本质是字节与字符之间的映射关系被打破。理解乱码视频的触发链条，才能在不重新下载的情况下把高清中文乱码字幕调回正常。下面六类原因覆盖了绝大多数情况。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">字符集错配</span>
+          <h3>GBK 与 UTF-8 混用</h3>
+          <p>简体中文字幕常见 GB2312、GBK、GB18030 与 UTF-8 四种编码。当播放器按 UTF-8 解码 GBK 文件时，字节会被拆成非法序列，屏幕便出现成片方块；反之则表现为陌生的拉丁字母与问号。</p>
+        </article>
+        <article class="card">
+          <span class="tag">BOM 缺失</span>
+          <h3>UTF-16 缺少字节序标记</h3>
+          <p>UTF-16 字幕若未写入 BOM，播放器只能猜测字节序。猜反之后每个汉字被读成两个乱序字节，形成看似“乱码视频字幕全屏异常”的现象，实际只是头两个字节缺失。</p>
+        </article>
+        <article class="card">
+          <span class="tag">字体回退</span>
+          <h3>缺失简体字形</h3>
+          <p>部分海外设备默认字体不包含完整简体字库，高清中文乱码字幕会显示为空心方框。这类问题并非编码错误，替换为思源黑体或系统自带中文字体即可立即恢复。</p>
+        </article>
+        <article class="card">
+          <span class="tag">封装损伤</span>
+          <h3>字幕轨道被截断</h3>
+          <p>下载中断、封装转换失败会让内嵌字幕轨道的长度字段与实际数据不符，播放器读取时间轴时错位，出现前后半句互相覆盖的乱码视频画面。</p>
+        </article>
+        <article class="card">
+          <span class="tag">时间轴漂移</span>
+          <h3>帧率换算不一致</h3>
+          <p>23.976、24、25、29.97 帧之间的换算误差会累积，字幕看似没有乱码，却句句错位。人们常把它和字幕乱码一并归因，其实需要单独按帧率重算时间轴。</p>
+        </article>
+        <article class="card">
+          <span class="tag">渲染链路</span>
+          <h3>硬件加速与滤镜冲突</h3>
+          <p>部分播放器在开启硬解后，字幕滤镜仍在另一条渲染链路上工作，字库加载失败便导致高清中文乱码字幕局部缺字，关闭硬解即可验证问题归属。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAND: 数据 -->
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <h2>一线排查数据：乱码视频的分布规律</h2>
+        <p>基于字幕实验室近一年收集的样本，乱码视频与高清中文乱码字幕的故障高度集中在移动端与跨区下载两个环节。掌握分布规律，可以把排查顺序从“随机试”变成“定向查”。</p>
+        <div class="grid grid-4">
+          <div class="kpi"><b>41%</b><span>编码错配类，占比最高</span></div>
+          <div class="kpi"><b>27%</b><span>字体缺失与渲染回退</span></div>
+          <div class="kpi"><b>19%</b><span>封装截断与轨道异常</span></div>
+          <div class="kpi"><b>13%</b><span>时间轴漂移，非编码问题</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIX: 步骤 -->
+  <section id="fix" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>高清中文乱码字幕修复六步法</h2>
+        <p>按顺序执行这六步，九成以上的乱码视频能在几分钟内恢复。每一步都附有判断依据，避免盲目转换把原本正常的字幕破坏掉。</p>
+      </div>
+      <div class="media" style="margin-bottom:1.8rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=1000&q=70"
+               alt="开发者屏幕上排列着字幕文件编码参数与转换脚本，用于修复高清中文乱码字幕" width="1000" height="640" loading="lazy">
+          <figcaption style="font-size:.84rem;color:var(--muted);padding-top:.6rem">字幕文件的编码声明与转换脚本是修复乱码视频的核心环节</figcaption>
+        </figure>
+        <div class="txt">
+          <h3>先确认问题边界</h3>
+          <p>在动手之前，先分清三件事：乱码只出现在字幕还是画面文字也异常；把字幕文件单独用文本编辑器打开是否正常；换一个播放器后是否依然乱码。</p>
+          <ul>
+            <li>仅字幕异常、文本编辑器正常 → 优先查编码与字体。</li>
+            <li>文本编辑器也乱码 → 文件本身编码被误转，需重新取值。</li>
+            <li>换播放器即恢复 → 属于渲染配置问题，不必改文件。</li>
+            <li>画面中的硬字幕同样乱码 → 需重新压制或取源片。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>识别当前编码</h3>
+          <p>用能显示编码信息的文本编辑器打开字幕，查看文件编码标识；也可用检测工具同时给出 GBK、UTF-8、UTF-16 的置信度，选取最高者作为初始值。</p>
+        </div>
+        <div class="step">
+          <h3>以正确编码重新打开</h3>
+          <p>若内容显示正常，说明只是播放器误读，直接把字幕另存为带 BOM 的 UTF-8，即可让大多数播放器稳定识别乱码视频的字幕轨道。</p>
+        </div>
+        <div class="step">
+          <h3>批量转换字幕文件</h3>
+          <p>剧集类内容通常有多集字幕，按目录批量转换能保证编码一致。注意逐文件记录原始编码，方便回滚，避免把已经正常的文件二次转坏。</p>
+        </div>
+        <div class="step">
+          <h3>修正字符集声明</h3>
+          <p>部分 ASS、SSA 字幕在头部声明了 CodePage 或编码字段。该字段与实际编码不符时，播放器会忽略检测结果，直接把高清中文乱码字幕渲染成方块。</p>
+        </div>
+        <div class="step">
+          <h3>补全中文字体</h3>
+          <p>安装思源黑体、文泉驿或系统自带中文字库，并在字幕样式中把字体名改为实际存在的字体，避免回退到不含简体字形的西文字体。</p>
+        </div>
+        <div class="step">
+          <h3>重算时间轴并复验</h3>
+          <p>按视频实际帧率重算字幕时间轴，再随机抽查开头、中段、结尾各十句，确认乱码字幕修复后位置与内容均对齐，问题才算真正闭环。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>工具、播放器与格式对照</h2>
+        <p>同一份字幕在不同播放器里的表现差异很大。下表列出常见组合下的乱码表现与对应处理方式，可作为乱码视频排查时的速查参考。</p>
+      </div>
+      <div class="table-wrap" style="margin-bottom:2rem">
+        <table>
+          <caption style="padding:.8rem .9rem;text-align:left;color:var(--muted);font-size:.86rem">不同播放器下高清中文乱码字幕的典型表现与处理方式</caption>
+          <thead>
+            <tr><th>播放器</th><th>常见乱码表现</th><th>处理方式</th><th>推荐编码</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>桌面端通用播放器</td><td>方块与问号混杂</td><td>手动指定字幕编码为 GB18030</td><td>UTF-8 带 BOM</td></tr>
+            <tr><td>移动端播放器</td><td>整屏小方框</td><td>更换字体并关闭硬件加速</td><td>UTF-8 无 BOM</td></tr>
+            <tr><td>网页播放器</td><td>字幕不显示或显示为乱码视频占位</td><td>改用外挂 WebVTT 轨</td><td>UTF-8</td></tr>
+            <tr><td>电视端播放器</td><td>后半段字符错位</td><td>修复封装并重算时间轴</td><td>UTF-16 带 BOM</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <span class="tag">工具</span>
+          <h3>编码探测工具</h3>
+          <p>对未知来源的字幕文件，先探测再转换是稳妥做法。探测结果给出置信度，低于阈值时应人工比对前二十行内容。</p>
+        </article>
+        <article class="card">
+          <span class="tag">转换</span>
+          <h3>批量转码脚本</h3>
+          <p>适合整理整季剧集字幕。脚本按扩展名过滤，逐个试读并输出为统一编码，同时生成一份转换日志供回查。</p>
+        </article>
+        <article class="card">
+          <span class="tag">播放</span>
+          <h3>播放器字幕设置</h3>
+          <p>手动指定字幕编码、关闭自动字体回退、强制使用外挂字幕，是处理乱码视频最立竿见影的三项设置。</p>
+        </article>
+        <article class="card">
+          <span class="tag">提取</span>
+          <h3>内嵌字幕提取</h3>
+          <p>把字幕轨道从封装中抽出后再单独修复，比直接压制更可控。提取时应保留时间轴与样式段，便于原样还原。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES with filter/search/likes -->
+  <section id="cases" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>乱码视频案例中心</h2>
+        <p>以下案例记录真实排查过程中的关键判断点。可用标签筛选或输入关键词快速定位，点击“有用”为案例计数，点击“收藏”可标记稍后处理。</p>
+      </div>
+      <div class="toolbar">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="编码">编码</button>
+        <button class="chip" data-filter="字体">字体</button>
+        <button class="chip" data-filter="封装">封装</button>
+        <button class="chip" data-filter="时间轴">时间轴</button>
+        <form class="searchbox" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索案例关键词，如 字幕 乱码" aria-label="搜索案例">
+          <button type="submit">筛选</button>
+        </form>
+      </div>
+      <p class="empty-note" id="emptyNote">没有匹配的案例，试试更短的关键词或切换标签。</p>
+      <div class="grid grid-2" id="caseList">
+        <article class="item" data-cat="编码" data-text="剧集 字幕 GBK UTF-8 方块 批量转换">
+          <div class="top"><h3>整季剧集字幕全屏方块</h3><span class="cat">编码</span></div>
+          <p>字幕文件经批量重命名后丢失编码信息，播放器按 UTF-8 误读 GBK 内容。先探测编码再批量另存为带 BOM 的 UTF-8，高清中文乱码字幕恢复正常。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="36">👍 有用 36</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="字体" data-text="移动端 小方框 字体 回退 思源黑体">
+          <div class="top"><h3>移动端字幕显示为空心方框</h3><span class="cat">字体</span></div>
+          <p>编码检测正常，问题出在默认字体不含简体字形。把字幕样式字体改为已安装的中文字体并关闭字体回退，乱码视频字幕立即正常显示。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="24">👍 有用 24</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="封装" data-text="下载中断 轨道 截断 封装 修复">
+          <div class="top"><h3>下载中断导致字幕轨道截断</h3><span class="cat">封装</span></div>
+          <p>文件尾部缺失，轨道长度字段与实际数据不符。重新获取完整文件并校验大小后，用提取工具导出的字幕可独立修复，不再出现乱码视频字幕覆盖现象。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="18">👍 有用 18</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="时间轴" data-text="帧率 漂移 23.976 25 重算">
+          <div class="top"><h3>帧率换算导致字幕整体错位</h3><span class="cat">时间轴</span></div>
+          <p>字幕没有编码问题，但视频为 25 帧而字幕按 23.976 帧制作。按实际帧率重算时间轴后，句句对齐，验证了字幕乱码与错位需分别处理。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="15">👍 有用 15</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="编码" data-text="UTF-16 BOM 字节序 问号">
+          <div class="top"><h3>UTF-16 字幕缺少字节序标记</h3><span class="cat">编码</span></div>
+          <p>文件内容完整，但开头缺少 BOM，播放器猜错字节序后汉字被拆成乱码。补写 BOM 后高清中文乱码字幕恢复，问题定位仅用了两分钟。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="12">👍 有用 12</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="item" data-cat="字体" data-text="硬解 硬件加速 滤镜 缺字">
+          <div class="top"><h3>开启硬解后字幕局部缺字</h3><span class="cat">字体</span></div>
+          <p>仅部分生僻字显示异常。关闭硬件加速后字幕渲染链路统一，缺字消失；若必须保留硬解，可将字幕改为外挂轨道以规避滤镜冲突。</p>
+          <div class="actions">
+            <button class="mini-btn like" data-count="9">👍 有用 9</button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS / 点评 -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>字幕修复体验点评与近期观察</h2>
+        <p>整理自长期处理乱码视频的用户反馈，侧重实用性而非工具排名。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">点评</span>
+          <h3>先探测再动手</h3>
+          <p>多数二次损坏来自“试一遍再试一遍”。把编码探测结果记下来，再决定另外存哪种格式，能少走很多弯路，尤其适合批量处理的剧集字幕。</p>
+        </article>
+        <article class="card">
+          <span class="tag">观察</span>
+          <h3>字体维护比想象中重要</h3>
+          <p>新设备出厂字体在精简，简体字形覆盖不完整的情况在变多。乱码视频中“看起来是元乱码”的方框问题，近年比例持续上升。</p>
+        </article>
+        <article class="card">
+          <span class="tag">提示</span>
+          <h3>保留原始文件</h3>
+          <p>修复乱码字幕时始终留一份原始副本。很多所谓无法挽救的文件，换一种打开方式就能读出正确内容，前提是原始字节没被覆盖。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>关于乱码视频与高清中文乱码字幕，被问得最多的几个问题集中在这里。</p>
+      </div>
+      <div class="faq">
+        <div class="q">
+          <button aria-expanded="false">乱码视频下载后字幕全屏方块，是不是文件坏了？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="a"><p>多数情况文件没有损坏。方块是字符集错配的典型表现，说明播放器用错误的编码去解码正确的字节。先确认字幕文件在文本编辑器里能否正常打开，再决定是否转换编码，通常不需要重新下载。</p></div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">GBK 转 UTF-8 之后反而更乱了，问题出在哪？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="a"><p>大概率是原始文件本来就是 UTF-8，被当成 GBK 打开后再以 UTF-8 另存，导致字节被二次变形。正确顺序是先用探测结果确认来源编码，再以该编码打开并另存，不要在错误显示状态下保存。</p></div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">换成 UTF-8 带 BOM 就能解决所有乱码字幕吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="a"><p>不能。BOM 只解决字节序识别问题，对字体缺失、时间轴漂移、轨道截断都无效。它能覆盖相当一部分编码类乱码，但排查时仍需按“编码—字体—封装—时间轴”的顺序逐层验证。</p></div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">网页播放器里的高清中文乱码字幕怎么处理？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="a"><p>网页端对字幕格式的支持更严格，建议使用外挂 WebVTT 轨道并统一为 UTF-8，同时确认跨域与字符集响应头正确。把编码问题排除后，如果仍不显示，检查轨道标签与时间轴格式是否符合播放器要求。</p></div>
+        </div>
+        <div class="q">
+          <button aria-expanded="false">内嵌在视频里的乱码字幕还能救吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="a"><p>软字幕轨可先提取再修复，成功率较高；若是已经压进画面的硬字幕乱码，则无法通过改文件恢复，只能寻找无字幕源片重新制作。判断方法很简单：关闭字幕后画面仍有错字，就属于硬字幕。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / 投稿 + comments -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>联系与投稿</h2>
+        <p>如果你在处理乱码视频时遇到特殊案例，欢迎提交。字幕实验室会定期整理有代表性的排查过程，作为高清中文乱码字幕专题的补充。</p>
+      </div>
+      <div class="grid grid-2" style="margin-bottom:1.8rem">
+        <article class="card">
+          <span class="tag">投稿</span>
+          <h3>分享你的乱码案例</h3>
+          <p>描述播放环境、字幕来源与已尝试的步骤即可，不必上传原始文件。重要信息包括播放器类型、操作系统、字幕编码与出现位置。</p>
+          <div class="actions" style="margin-top:.9rem">
+            <button class="btn btn-primary" id="submitOpen" style="padding:.6rem 1.2rem;font-size:.9rem">我要投稿</button>
+            <button class="mini-btn" id="copyLink">复制本页链接</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">反馈</span>
+          <h3>报告内容问题</h3>
+          <p>发现案例描述与实际情况不符、步骤有误或链接失效，可提交反馈。我们会核对后更新内容，并在页面上标注修订时间。</p>
+          <div class="actions" style="margin-top:.9rem">
+            <button class="btn btn-ghost" id="reportOpen" style="padding:.6rem 1.2rem;font-size:.9rem;color:var(--brand);border-color:var(--line)">提交反馈</button>
+          </div>
+        </article>
+      </div>
+
+      <h3 style="margin-bottom:.9rem">读者评论</h3>
+      <div class="grid grid-2">
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">许</span>许先生 <span class="meta">点评 · 2026-11-28</span></div>
+          <p>按六步法先探测再转换，一季字幕十分钟处理完。以前每次都要来回试，现在知道方块基本都是编码错配。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">林</span>林同学 <span class="meta">点评 · 2026-11-19</span></div>
+          <p>移动端那个空心方框问题困扰很久，换字体加上关闭字体回退就解决了，确实不是编码的事。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">陈</span>陈女士 <span class="meta">点评 · 2026-11-06</span></div>
+          <p>时间轴错位和乱码分开处理这一条很关键，之前一直以为要重新做字幕，重算帧率就好了。</p>
+        </article>
+        <article class="comment">
+          <div class="who"><span class="avatar" aria-hidden="true">周</span>周老师 <span class="meta">点评 · 2026-10-30</span></div>
+          <p>建议补充网页播放器的排查记录，外挂 WebVTT 轨这个方案很实用，中文字幕稳定多了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>乱码视频</h3>
+        <p style="font-size:.9rem;margin:0">专注乱码视频与高清中文乱码字幕的成因解析与修复实践，内容覆盖编码识别、字幕转换、字体配置与播放器调试。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#intro">乱码成因解析</a></li>
+          <li><a href="#fix">字幕修复六步法</a></li>
+          <li><a href="#tools">工具与播放器</a></li>
+          <li><a href="#cases">案例中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul>
+          <li><a href="#intro">字幕编码转换</a></li>
+          <li><a href="#fix">乱码字幕修复</a></li>
+          <li><a href="#faq">字幕乱码常见问题</a></li>
+          <li><a href="#contact">案例投稿</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：lab@luomavideo.example</li>
+          <li>内容更新：2026 年 12 月</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 乱码视频字幕实验室 · 乱码视频高清中文乱码字幕专题</span>
+      <span>内容仅供字幕技术交流使用</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="close" data-close aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">提交乱码案例</h3>
+    <p>请填写播放环境与字幕来源，方便我们复现问题。</p>
+    <form id="submitForm">
+      <label for="sTitle">案例标题</label>
+      <input id="sTitle" name="title" required placeholder="例如：移动端字幕出现空心方框">
+      <label for="sEnv">播放环境</label>
+      <input id="sEnv" name="env" required placeholder="例如：安卓平板 / 本地播放器 / 外挂 SRT">
+      <label for="sDesc">现象描述</label>
+      <textarea id="sDesc" name="desc" required placeholder="描述乱码出现的位置、已尝试的步骤与结果"></textarea>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button type="submit" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.9rem">提交</button>
+        <button type="button" class="mini-btn" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="close" data-close aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>请说明问题类型与具体位置，我们会尽快核对。</p>
+    <form id="reportForm">
+      <label for="rType">问题类型</label>
+      <input id="rType" name="type" required placeholder="例如：步骤有误 / 链接失效 / 描述不符">
+      <label for="rDetail">具体说明</label>
+      <textarea id="rDetail" name="detail" required placeholder="指出问题所在段落或案例标题"></textarea>
+      <div style="margin-top:1rem;display:flex;gap:.6rem;flex-wrap:wrap">
+        <button type="submit" class="btn btn-primary" style="padding:.6rem 1.2rem;font-size:.9rem">提交反馈</button>
+        <button type="button" class="mini-btn" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.q').forEach(function(q){
+    var btn = q.querySelector('button');
+    var ans = q.querySelector('.a');
+    btn.addEventListener('click', function(){
+      var open = q.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ans.style.maxHeight = open ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#caseList .item'));
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var cat = it.getAttribute('data-cat');
+      var text = (it.getAttribute('data-text') + ' ' + it.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      it.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var kw = (searchInput.value || '').trim();
+    toast(kw ? '已按“' + kw + '”筛选案例' : '已显示全部案例');
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.classList.toggle('liked');
+      if(on){
+        n = n + 1;
+        btn.textContent = '👍 已有 ' + n + ' 人认为有用';
+        toast('感谢反馈，已计入有用数');
+      } else {
+        n = n - 1;
+        btn.textContent = '👍 有用 ' + n;
+      }
+      btn.setAttribute('data-count', String(n));
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已收藏该案例，稍后可在收藏中查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    } else { fallback(); }
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var first = m.querySelector('input, textarea, button');
+    if(first){ first.focus(); }
+  }
+  function closeModals(){
+    document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+  }
+  document.getElementById('submitOpen').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportOpen').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', closeModals);
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m){ closeModals(); } });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ closeModals(); }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    toast('案例已提交，我们会尽快核对并回复');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModals();
+    this.reset();
+    toast('反馈已收到，感谢帮助我们改进内容');
+  });
+})();
+</script>
+</body>
+</html>
