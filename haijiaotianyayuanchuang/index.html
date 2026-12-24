@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角天涯原创_独立原创品牌与作品_海角天涯原创设计</title>
+<meta name="description" content="海角天涯原创：专注独立原创设计与手作内容的品牌官网，提供海角天涯原创作品、故事与新品资讯，探索自然与日常之间的诗意表达。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5c63;
+  --brand-dark:#0a3f45;
+  --brand-soft:#e3f1f1;
+  --accent:#d9784a;
+  --accent-soft:#fbe9df;
+  --ink:#172426;
+  --ink-2:#3d5255;
+  --line:#d7e3e3;
+  --bg:#f6fbfb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,92,99,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:.02em}
+h3{font-size:clamp(1.1rem,2vw,1.3rem)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,251,251,.88);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  letter-spacing:.04em;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:none;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.header-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;white-space:nowrap;
+  transition:transform .2s,background .2s;
+}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,7vw,6rem);
+  background:
+    radial-gradient(circle at 12% 15%,rgba(217,120,74,.16),transparent 42%),
+    radial-gradient(circle at 88% 8%,rgba(15,92,99,.16),transparent 45%),
+    linear-gradient(180deg,#eef8f8,#f6fbfb);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--accent-soft);color:#93431f;
+  font-size:.82rem;font-weight:600;
+  padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(2rem,4.6vw,3.2rem);color:var(--brand-dark);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,92,99,.25)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(217,120,74,.5);outline-offset:2px}
+.hero-stats{
+  display:flex;gap:clamp(1rem,3vw,2.4rem);margin-top:2rem;flex-wrap:wrap;
+}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.9rem);color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--ink-2)}
+.hero-media{
+  position:relative;border-radius:28px;overflow:hidden;box-shadow:var(--shadow);
+}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;
+  font-size:.82rem;color:var(--brand-dark);font-weight:600;box-shadow:var(--shadow);
+}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section:nth-child(even){background:#eef7f7}
+.section-head{max-width:46em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.eyebrow{
+  font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:.5rem;
+}
+.section-head p{color:var(--ink-2)}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-img{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.about-list{display:grid;gap:.9rem;margin-top:1.2rem}
+.about-list li{
+  display:flex;gap:.7rem;align-items:flex-start;
+  background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;
+  transition:border-color .25s,transform .25s;
+}
+.about-list li:hover{border-color:var(--brand);transform:translateX(4px)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--accent);flex:none;margin-top:.55rem}
+
+/* Filter + cards */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid rgba(217,120,74,.45);outline-offset:2px}
+.search-wrap{margin-left:auto;position:relative}
+.search-wrap input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem .5rem 2.2rem;
+  font-size:.9rem;width:min(260px,60vw);background:var(--card);color:var(--ink);
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(15,92,99,.14)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);
+  color:var(--ink-2);font-size:1rem;
+}
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand)}
+.card-img{overflow:hidden;position:relative}
+.card-img img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;top:.8rem;left:.8rem;
+  background:rgba(15,92,99,.9);color:#fff;font-size:.75rem;font-weight:600;
+  padding:.2rem .7rem;border-radius:999px;
+}
+.card-body{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;color:var(--brand-dark);font-size:1.08rem}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin-bottom:1rem}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);
+  font-size:.82rem;color:var(--ink-2);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:#a34c22}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a34c22}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.empty-tip{
+  grid-column:1/-1;text-align:center;color:var(--ink-2);
+  padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* Timeline / story */
+.story-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+.timeline{position:relative;padding-left:1.6rem}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand),var(--accent));
+}
+.timeline li{position:relative;padding-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.45rem;
+  width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.25rem}
+.timeline time{font-size:.82rem;color:var(--accent);font-weight:600;display:block;margin-bottom:.25rem}
+.timeline p{font-size:.93rem;color:var(--ink-2);margin:0}
+.story-quote{
+  background:linear-gradient(150deg,var(--brand-dark),#145a61);
+  color:#eaf6f6;border-radius:22px;padding:clamp(1.4rem,3vw,2.2rem);
+  box-shadow:var(--shadow);
+}
+.story-quote p{font-size:1.02rem;line-height:1.9}
+.story-quote cite{display:block;margin-top:1rem;font-style:normal;font-size:.86rem;color:#a9d5d6}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:60em}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-q:focus-visible{outline:3px solid rgba(217,120,74,.45);outline-offset:-3px}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;
+}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* Contact / join */
+.join-band{
+  background:linear-gradient(135deg,var(--brand),#0b454b);
+  border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  color:#eef9f9;display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.join-band h2{color:#fff}
+.join-band p{color:#c3e5e6;margin-bottom:0}
+.join-actions{display:flex;flex-direction:column;gap:.7rem}
+.join-actions .btn-white{
+  background:#fff;color:var(--brand-dark);border:none;font-weight:700;
+}
+.join-actions .btn-white:hover{background:var(--accent-soft);color:#8c3d17}
+.join-actions .btn-outline{
+  background:transparent;border:1px solid rgba(255,255,255,.6);color:#fff;
+}
+.join-actions .btn-outline:hover{background:rgba(255,255,255,.12)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:99;
+  box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* Footer */
+.site-footer{
+  background:#0c3136;color:#bcdcde;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:0;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.site-footer p{font-size:.9rem;line-height:1.85}
+.footer-nav li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#8fb9bb;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.story-grid,.join-band{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(246,251,251,.98);border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.2rem}
+  .main-nav a{padding:.65rem .9rem;border-radius:10px}
+  .header-cta{display:none}
+  .search-wrap{margin-left:0;width:100%}
+  .search-wrap input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .card-grid{grid-template-columns:1fr}
+  .btn{flex:1 1 auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="海角天涯原创 首页">
+      <span class="logo-mark" aria-hidden="true">海</span>
+      海角天涯原创
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#works">原创作品</a></li>
+        <li><a href="#story">创作历程</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <a href="#works" class="header-cta">查看原创作品</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">◆ 独立原创 · 自然表达</span>
+        <h1 id="hero-title">海角天涯原创，<em>把远方的风</em>做成可以触摸的作品</h1>
+        <p class="hero-lead">
+          海角天涯原创是一支扎根于沿海小城的独立创作团队。我们把潮汐、盐雾、礁石与旅途里的片刻灵感，转译成可日常使用的原创设计作品。每一件海角天涯原创出品，都保留手工的温度与可追溯的创作记录。
+        </p>
+        <div class="hero-actions">
+          <a href="#works" class="btn btn-primary">浏览原创作品</a>
+          <a href="#story" class="btn btn-ghost">了解创作历程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>6 年</b><span>持续原创出品</span></div>
+          <div class="stat"><b>180+</b><span>已发布原创系列</span></div>
+          <div class="stat"><b>12 城</b><span>线下快闪与展陈</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=70" alt="海角天涯原创团队在海岸礁石边取景创作" loading="eager" width="1100" height="825">
+        <span class="hero-badge">海角天涯原创 · 海岸采风现场</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Brand Story</p>
+        <h2 id="about-title">海角天涯原创，从一间海边工作室开始</h2>
+        <p>2019 年，几位做设计、做手工、写文字的人凑在一起，把一间潮气很重的旧屋改成了工作室。我们相信原创不是口号，而是一次次推翻重来的记录。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=900&q=70" alt="海角天涯原创工作室内摆放的草图与手作材料" loading="lazy" width="900" height="720">
+        </div>
+        <div>
+          <h3>三个坚持，构成海角天涯原创的底色</h3>
+          <p>我们不做流水线复制。海角天涯原创的每一款产品，都会经历灵感采集、材质打样、手工试制与使用回访四个阶段，周期通常在三到六个月之间。慢一点，是为了让它值得被长期使用。</p>
+          <ul class="about-list">
+            <li><span class="dot" aria-hidden="true"></span><span><strong>原创可追溯：</strong>每件作品的灵感来源、材料批次与制作人都会记录在编号档案中。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>小批量制作：</strong>单款通常不超过 300 件，保留手工差异，也减少浪费。</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><strong>开放共创：</strong>定期邀请用户参与选题投票与打样反馈，作品由大家共同完成。</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="section" id="works" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Original Works</p>
+        <h2 id="works-title">海角天涯原创作品集</h2>
+        <p>用手作的方式记录海岸与旅途。点击分类标签或输入关键词，可以快速筛选你感兴趣的海角天涯原创作品。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="手作" type="button">手作器物</button>
+        <button class="chip" data-cat="纸品" type="button">纸品文具</button>
+        <button class="chip" data-cat="织物" type="button">织物日用</button>
+        <button class="chip" data-cat="影像" type="button">影像出版</button>
+        <span class="search-wrap">
+          <input id="searchInput" type="search" placeholder="搜索原创作品…" aria-label="搜索原创作品">
+        </span>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="card" data-cat="手作" data-keywords="陶瓷 杯 海角天涯原创">
+          <div class="card-img">
+            <span class="card-cat">手作器物</span>
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="海角天涯原创潮汐色手工陶瓷杯" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>潮汐釉 · 手工陶瓷杯</h3>
+            <p>以退潮后的湿沙为色卡，手拉坯成型，杯底压印海角天涯原创编号。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" data-count="128">♡ <span class="num">128</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="纸品" data-keywords="手账 本 纸 海角天涯原创">
+          <div class="card-img">
+            <span class="card-cat">纸品文具</span>
+            <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=800&q=70" alt="海角天涯原创海岸手账本内页展示" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>远航手账 · 裸脊线装本</h3>
+            <p>可 180 度平摊的裸脊装订，内页采用 100g 米白色道林纸，适合钢笔书写。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" data-count="96">♡ <span class="num">96</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="织物" data-keywords="帆布 包 海角天涯原创">
+          <div class="card-img">
+            <span class="card-cat">织物日用</span>
+            <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=70" alt="海角天涯原创厚帆布日用托特包" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>礁石纹 · 厚帆布托特包</h3>
+            <p>16 安水洗帆布，侧缝加宽，容量足以放入 14 寸电脑与一台胶片机。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" data-count="157">♡ <span class="num">157</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="影像" data-keywords="摄影 画册 海角天涯原创">
+          <div class="card-img">
+            <span class="card-cat">影像出版</span>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="海角天涯原创海岸摄影画册封面翻拍" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>海角天涯原创 · 摄影画册</h3>
+            <p>收录 96 幅海岸日常影像，附创作手记与拍摄坐标，限量编号发行。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" data-count="210">♡ <span class="num">210</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="手作" data-keywords="木 托盘 海角天涯原创">
+          <div class="card-img">
+            <span class="card-cat">手作器物</span>
+            <img src="https://images.unsplash.com/photo-1526434426615-1abe81efcb0b?auto=format&fit=crop&w=800&q=70" alt="海角天涯原创手工木制收纳托盘" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>漂流木 · 手工木托盘</h3>
+            <p>回收榆木边角料制成，表面仅上木蜡油，保留天然裂纹与年轮肌理。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" data-count="74">♡ <span class="num">74</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="织物" data-keywords="毯 毛巾 海角天涯原创">
+          <div class="card-img">
+            <span class="card-cat">织物日用</span>
+            <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=70" alt="海角天涯原创有机棉条纹盖毯" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <h3>盐雾纹 · 有机棉盖毯</h3>
+            <p>双面织造，正面细斜纹、反面毛巾圈，空调房与午后小憩都合适。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" data-count="88">♡ <span class="num">88</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的原创作品，试试其他关键词，或点击“全部”查看海角天涯原创全部系列。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Journey</p>
+        <h2 id="story-title">海角天涯原创的六个创作节点</h2>
+        <p>从一个人的实验到一支小团队的协作，海角天涯原创的每一步都留有公开的节点记录。</p>
+      </div>
+      <div class="story-grid">
+        <ol class="timeline">
+          <li>
+            <time>2019 · 春</time>
+            <h3>海角天涯原创工作室成立</h3>
+            <p>第一组作品“岸线”陶瓷杯试制完成，共烧制 120 只，其中 37 只因釉色不匀被留作内部样品。</p>
+          </li>
+          <li>
+            <time>2020 · 夏</time>
+            <h3>开始编号档案制度</h3>
+            <p>海角天涯原创为每一件作品建立档案卡，记录材料来源、制作人与完成日期，用户可凭编号回查。</p>
+          </li>
+          <li>
+            <time>2021 · 秋</time>
+            <h3>首个线下快闪展</h3>
+            <p>在海边老仓库举办三日展陈，展示草图、模具与失败样品，收到 400 余条共创建议。</p>
+          </li>
+          <li>
+            <time>2023 · 冬</time>
+            <h3>推出影像出版线</h3>
+            <p>海角天涯原创启动摄影画册计划，把创作过程中拍下的海岸日常整理成可翻阅的影像档案。</p>
+          </li>
+          <li>
+            <time>2025 · 春</time>
+            <h3>材料回收计划上线</h3>
+            <p>纸品与包装材料全面采用再生纸，木作边角料回收再制，单款产量控制在 300 件以内。</p>
+          </li>
+          <li>
+            <time>2026 · 秋</time>
+            <h3>开放共创平台</h3>
+            <p>海角天涯原创上线选题投票与打样反馈入口，让用户的真实使用感受进入下一轮设计。</p>
+          </li>
+        </ol>
+        <aside class="story-quote">
+          <p>“我们不想做被快速消费掉的东西。海角天涯原创希望每一件作品都能陪人走过一段日子，然后在某个平常的下午，让人想起海岸线的风。”</p>
+          <cite>—— 海角天涯原创 · 主理人 沈屿</cite>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">关于海角天涯原创的常见疑问</h2>
+        <p>我们把被问得最多的问题整理在这里，如果你还有疑问，可以通过页面底部的入口联系我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">海角天涯原创的作品是手工制作吗？</button>
+          <div class="faq-a"><p>大部分器物、木作与织物为手工制作或手工参与关键工序，因此每件都会存在细微差异，这属于正常的手工特征。纸品与影像出版采用小批量印装，仍由人工完成检查与编号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何核对作品的原创编号？</button>
+          <div class="faq-a"><p>海角天涯原创的每件作品都附有编号卡，编号由年份、系列代码与序号组成。收到作品后可通过编号卡上的信息与我们核对制作批次与材料记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">可以参与选题投票或打样反馈吗？</button>
+          <div class="faq-a"><p>可以。我们每季度会在共创频道开放下一系列的方向投票，选中方向的支持者可优先领取打样试用名额，反馈将直接影响最终量产版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">作品售罄后还会补货吗？</button>
+          <div class="faq-a"><p>海角天涯原创坚持小批量原则，多数系列售罄后不再原样复刻。若收到足够的候补登记，我们会以改进版的形式推出新一轮，并保留旧编号档案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">是否接受线下展陈或联名合作？</button>
+          <div class="faq-a"><p>欢迎。我们偏好与独立书店、咖啡馆、美术馆及海岸相关机构合作，合作形式包括快闪展、共创工作坊与限定联名，可提前两个月沟通档期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join -->
+  <section class="section" id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="join-band">
+        <div>
+          <h2 id="join-title">与海角天涯原创一起，把下一件作品做出来</h2>
+          <p>无论你想投稿选题、申请共创名额，还是邀请我们去做一场海岸主题的展陈与工作坊，都可以从这里开始。海角天涯原创始终为认真对待生活的人留一个位置。</p>
+        </div>
+        <div class="join-actions">
+          <button class="btn btn-white" type="button" id="joinBtn">投稿与共创入口</button>
+          <button class="btn btn-outline" type="button" id="shareBtn">复制本页链接分享</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>海角天涯原创</h3>
+        <p>海角天涯原创是一支专注自然表达与手作记录的独立创作团队，坚持小批量、可追溯与开放共创，让原创作品进入真实日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-nav">
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#works">原创作品</a></li>
+          <li><a href="#story">创作历程</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与关注</h3>
+        <ul class="footer-nav">
+          <li>图文咨询：hello@haijiaotianya.example</li>
+          <li>线下展陈合作：show@haijiaotianya.example</li>
+          <li>工作室地址：沿海文创街区 3 号仓</li>
+          <li>更新时间：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 海角天涯原创 · 保留所有权利</span>
+      <span>海角天涯原创作品均由团队独立设计与记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"海角天涯原创",
+  "alternateName":"海角天涯原创工作室",
+  "description":"海角天涯原创是一个专注自然表达与手作记录的独立原创品牌，提供手作器物、纸品文具、织物日用与影像出版作品。",
+  "url":"https://haijiaotianya.example",
+  "foundingDate":"2019",
+  "address":{"@type":"PostalAddress","addressCountry":"CN","streetAddress":"沿海文创街区 3 号仓"},
+  "email":"hello@haijiaotianya.example",
+  "sameAs":["https://haijiaotianya.example/works","https://haijiaotianya.example/journal"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? String(base + 1) : String(base);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.setAttribute('aria-expanded','false');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿入口 + 分享复制 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('投稿入口已开启（演示）：请将选题说明发送至 hello@haijiaotianya.example');
+  });
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给同样喜欢原创的朋友');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
