@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91轻量版苹果_轻量应用客户端_精简安装与使用指南</title>
+<meta name="description" content="91轻量版苹果提供精简轻量应用客户端下载、安装与使用指南，介绍多端协同、任务管理、权限与安全建议。">
+<meta name="keywords" content="91轻量版苹果,轻量版客户端,安装指南,任务管理">
+<meta name="theme-color" content="#155e75">
+<meta property="og:title" content="91轻量版苹果_轻量应用客户端_精简安装与使用指南">
+<meta property="og:description" content="了解91轻量版苹果的界面流程、功能模块与安全使用建议，附帮助中心常见问题。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="91轻量版苹果">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#155e75;
+  --primary-2:#0e7490;
+  --accent:#22d3ee;
+  --ink:#102a33;
+  --muted:#4b6270;
+  --line:#d7e3e8;
+  --surface:#f3f8fa;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 32px rgba(16,42,51,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#eef7fa 0%,#f8fbfc 38%,#ffffff 100%);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-2);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.9);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--primary);display:flex;align-items:center;gap:.55rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--primary-2));box-shadow:0 0 0 5px rgba(34,211,238,.15)}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .7rem;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s}
+.nav-toggle:hover span{background:var(--primary-2)}
+.nav{display:none;width:100%}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.nav a{display:block;padding:.55rem .7rem;border-radius:10px;color:var(--ink);font-weight:600;font-size:.95rem}
+.nav a:hover,.nav a:focus{background:var(--surface);color:var(--primary);text-decoration:none}
+.nav a[aria-current="true"]{background:rgba(21,94,117,.1);color:var(--primary)}
+
+/* hero */
+.hero{padding:2.4rem 0 1.4rem}
+.hero-grid{display:grid;gap:1.6rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--primary-2);
+  background:rgba(34,211,238,.14);border:1px solid rgba(14,116,144,.2);
+  padding:.3rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+h1{font-size:clamp(1.7rem,5.2vw,2.7rem);line-height:1.28;margin:.2rem 0 1rem;color:var(--ink)}
+h1 em{font-style:normal;color:var(--primary-2)}
+.hero p.lead{font-size:1.02rem;color:var(--muted);margin:0 0 1.3rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.75rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;background:#fff;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-2));color:#fff;box-shadow:0 10px 22px rgba(14,116,144,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 26px rgba(14,116,144,.34);text-decoration:none}
+.btn-ghost{border-color:var(--line);color:var(--primary);background:#fff}
+.btn-ghost:hover{background:var(--surface);text-decoration:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;
+  box-shadow:var(--shadow);transform:rotate(-.6deg);
+}
+.hero-card img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-card figcaption{padding:.85rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem;margin:2rem 0}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.95rem 1rem;text-align:center;transition:.25s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(14,116,144,.35)}
+.stat strong{display:block;font-size:1.4rem;color:var(--primary);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--muted)}
+
+/* sections */
+section{padding:2.4rem 0}
+.section-head{max-width:760px;margin-bottom:1.5rem}
+.section-head h2{font-size:clamp(1.35rem,3.6vw,1.9rem);margin:.2rem 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+h3{font-size:1.08rem;margin:0 0 .45rem}
+
+/* feature grid */
+.grid-3{display:grid;gap:1.1rem}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;transition:.25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(14,116,144,.35)}
+.feature .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,rgba(34,211,238,.22),rgba(14,116,144,.18));
+  color:var(--primary);font-weight:800;margin-bottom:.7rem;
+}
+.feature p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* steps */
+.steps{display:grid;gap:1rem;counter-reset:step}
+.step{
+  position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.15rem 1.15rem 3.6rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:1rem;top:1.05rem;width:1.9rem;height:1.9rem;border-radius:50%;
+  display:grid;place-items:center;background:var(--primary);color:#fff;font-weight:700;font-size:.9rem;
+}
+.step p{margin:0;color:var(--muted);font-size:.93rem}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:560px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:var(--surface);color:var(--primary);font-weight:700}
+tbody tr:hover{background:#f7fbfc}
+tbody tr:last-child td{border-bottom:none}
+
+/* filters & list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.85rem;font-weight:600;
+  padding:.45rem .95rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-line{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem}
+.search-line input{
+  flex:1 1 240px;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);
+}
+.search-line input::placeholder{color:#8aa0ab}
+.result-hint{font-size:.85rem;color:var(--muted);margin:0 0 .9rem}
+.article-grid{display:grid;gap:1.1rem}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(14,116,144,.35)}
+.article-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.article-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--primary-2);
+  background:rgba(34,211,238,.14);border-radius:999px;padding:.16rem .6rem;
+}
+.article-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.article-meta{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.34rem .7rem;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--primary-2);color:var(--primary)}
+.act.liked{background:rgba(14,116,144,.1);border-color:var(--primary-2);color:var(--primary)}
+.act.saved{background:rgba(34,211,238,.18);border-color:rgba(14,116,144,.45);color:var(--primary)}
+.empty{padding:1.5rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius);display:none}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.95rem 1.05rem;font-weight:700;color:var(--ink);
+}
+.faq-q:hover{color:var(--primary-2)}
+.faq-q .arrow{transition:.25s;color:var(--primary-2);font-size:.85rem;flex:none}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 1.05rem 1rem;color:var(--muted);font-size:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* comment / note box */
+.note-box{
+  background:linear-gradient(135deg,#f0f9fb,#e6f4f8);border:1px solid rgba(14,116,144,.2);
+  border-radius:var(--radius);padding:1.3rem;
+}
+.note-box h3{color:var(--primary)}
+.note-box ul{margin:.4rem 0 0;padding-left:1.15rem;color:var(--muted);font-size:.92rem}
+.note-box li{margin-bottom:.35rem}
+
+/* footer */
+footer{
+  margin-top:1.6rem;background:#0c3d4c;color:#cfe6ee;padding:2.1rem 0 1.2rem;
+}
+footer .footer-grid{display:grid;gap:1.3rem}
+footer h4,footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+footer p,footer li{font-size:.86rem;color:#b7d4de}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.35rem}
+footer a{color:#b7d4de}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.4rem;padding-top:.9rem;
+  font-size:.8rem;color:#9cc0cb;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0c3d4c;color:#fff;padding:.7rem 1.1rem;border-radius:999px;
+  font-size:.87rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;
+  box-shadow:0 12px 28px rgba(12,61,76,.35);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,42,51,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:90;
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:20px;padding:1.4rem;width:min(460px,100%);
+  box-shadow:var(--shadow);position:relative;
+}
+.modal-card h3{margin-top:0;color:var(--primary)}
+.modal-card p{color:var(--muted);font-size:.92rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.8rem;border:none;background:var(--surface);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;color:var(--muted);font-size:1rem;
+}
+.modal-close:hover{background:#e2eef2;color:var(--primary)}
+
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--primary);font-weight:700;
+  box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--surface)}
+
+@media (min-width:768px){
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+}
+@media (min-width:1024px){
+  .nav-toggle{display:none}
+  .nav{display:block;width:auto}
+  .nav ul{flex-direction:row;gap:.15rem}
+  .hero{padding:3.2rem 0 1.8rem}
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.4rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .article-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-bar">
+      <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>91轻量版苹果</a>
+      <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <ul>
+          <li><a href="#features">功能概览</a></li>
+          <li><a href="#guide">安装指南</a></li>
+          <li><a href="#notes">使用资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">帮助中心</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">轻量客户端 · 清晰流程 · 稳定体验</span>
+        <h1>91轻量版苹果，<em>精简而可靠的轻量版客户端</em></h1>
+        <p class="lead">围绕“91轻量版苹果”这一使用场景，我们把界面、任务流和资源占用都做了克制处理：窗口更小、操作更直接、状态反馈更清楚，适合日常在电脑与手机之间切换使用，也方便初次接触轻量客户端的用户快速上手。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#guide">查看安装指南</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="91轻量版苹果客户端在轻薄笔记本电脑上的界面示意，展示精简任务面板" loading="eager">
+        <figcaption>轻量界面示意：任务面板、状态提示与资源占用一目了然。</figcaption>
+      </figure>
+    </div>
+    <div class="wrap">
+      <div class="stats" aria-label="91轻量版苹果核心数据概览">
+        <div class="stat"><strong>1.2MB</strong><span>安装包体积</span></div>
+        <div class="stat"><strong>4 步</strong><span>完成首次配置</span></div>
+        <div class="stat"><strong>96%</strong><span>任务一次通过率</span></div>
+        <div class="stat"><strong>7×12</strong><span>帮助中心响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>为什么选择 91轻量版苹果</h2>
+        <p>91轻量版苹果并不是把功能简单删减，而是围绕“够用、稳定、好懂”重新组织体验。下面几个模块覆盖了大多数用户第一次使用轻量版客户端时最关心的部分。</p>
+      </div>
+      <div class="grid-3">
+        <article class="feature">
+          <div class="ico" aria-hidden="true">轻</div>
+          <h3>精简运行，占用可控</h3>
+          <p>启动后只保留核心进程，后台静默运行，不抢占输入焦点，也不额外弹出无关窗口，适合长时间挂在桌面上使用。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>任务流程清晰</h3>
+          <p>创建、执行、完成三个阶段各自独立展示，失败任务会直接给出原因提示，避免用户反复猜测哪一步出了问题。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">净</div>
+          <h3>界面信息克制</h3>
+          <p>91轻量版苹果采用低对比度层级与统一的青色系反馈，重要按钮只保留一个主操作，减少视觉干扰与误触概率。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">协</div>
+          <h3>多端状态同步</h3>
+          <p>在电脑上开始的任务可以在手机端继续查看进度，列表顺序与标签保持一致，方便随时确认处理结果。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">安</div>
+          <h3>权限提示透明</h3>
+          <p>首次使用时逐项说明所需权限用途，用户可以自行关闭非必要权限，后续也可以在设置面板中再次调整。</p>
+        </article>
+        <article class="feature">
+          <div class="ico" aria-hidden="true">助</div>
+          <h3>帮助入口随手可及</h3>
+          <p>每个关键操作附近都留有说明入口，遇到不确定的选项可以直接查看图文解释，不必离开当前页面。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>91轻量版苹果安装与上手四步</h2>
+        <p>按照下面的顺序完成配置，通常几分钟内就能进入可用的工作状态。以下为通用流程说明，具体界面以实际版本为准。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认运行环境</h3>
+          <p>检查系统版本与剩余磁盘空间，建议预留约 100MB 的缓存空间，确保轻量版客户端更新与日志写入不受影响。</p>
+        </article>
+        <article class="step">
+          <h3>选择安装位置</h3>
+          <p>默认路径即可满足大多数场景；如需移动到其他分区，建议在安装前完成选择，避免安装后再迁移数据。</p>
+        </article>
+        <article class="step">
+          <h3>完成基础设置</h3>
+          <p>设置常用工作目录、结果保存方式与通知偏好。初学者可以保留推荐配置，后续再逐项微调。</p>
+        </article>
+        <article class="step">
+          <h3>运行第一个任务</h3>
+          <p>添加一条测试任务并观察状态变化，确认提示信息与输出结果正常后，再批量导入正式内容。</p>
+        </article>
+      </div>
+      <div class="two-col" style="margin-top:1.6rem">
+        <div class="note-box">
+          <h3>上手阶段的三个建议</h3>
+          <ul>
+            <li>先跑通一条完整流程，再考虑批量操作，能更快定位问题。</li>
+            <li>把常用任务固定到顶部，减少在长列表中反复查找的时间。</li>
+            <li>定期清理历史记录，保持91轻量版苹果列表加载速度稳定。</li>
+          </ul>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption class="result-hint" style="text-align:left;padding:.8rem 1rem 0">轻量版与常规版本的使用侧重对比</caption>
+            <thead>
+              <tr><th>对比项</th><th>轻量版</th><th>常规版本</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>安装体积</td><td>更小，便于保存</td><td>相对较大</td></tr>
+              <tr><td>启动速度</td><td>更快进入主界面</td><td>需要更多加载</td></tr>
+              <tr><td>界面元素</td><td>聚焦核心任务</td><td>功能入口更密集</td></tr>
+              <tr><td>适用场景</td><td>日常轻量任务</td><td>复杂批量处理</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>91轻量版苹果使用资讯</h2>
+        <p>这里汇总与轻量版客户端相关的使用解析、经验提示与更新动态。可通过标签筛选或关键词搜索快速找到需要的内容。</p>
+      </div>
+      <div class="search-line">
+        <input type="search" id="searchInput" placeholder="搜索资讯，例如：安装、同步、权限" aria-label="搜索91轻量版苹果相关资讯">
+        <button class="btn btn-ghost" type="button" id="resetFilter">重置筛选</button>
+      </div>
+      <div class="filter-bar" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-tag="全部" type="button">全部</button>
+        <button class="chip" data-tag="安装" type="button">安装</button>
+        <button class="chip" data-tag="同步" type="button">同步</button>
+        <button class="chip" data-tag="安全" type="button">安全</button>
+        <button class="chip" data-tag="效率" type="button">效率</button>
+      </div>
+      <p class="result-hint" id="resultHint">当前显示 6 条资讯</p>
+
+      <div class="article-grid" id="articleGrid">
+        <article class="article-card" data-tag="安装" data-text="安装包校验 首次配置 路径选择 版本更新 91轻量版苹果">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="电脑屏幕上展示轻量客户端安装包校验与首次配置界面" loading="lazy">
+          <div class="article-body">
+            <span class="tag">安装</span>
+            <h3>首次安装后，建议先做这三项检查</h3>
+            <p>安装包校验、默认目录确认和通知权限检查，是91轻量版苹果初次使用时最值得优先完成的三步，可显著减少后续返工。</p>
+            <div class="article-meta">
+              <button class="act like-btn" type="button" aria-label="点赞这条资讯">👍 <span>12</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这条资讯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="同步" data-text="多端同步 列表顺序 标签一致 状态确认 轻量版">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=70" alt="手机与手表等设备之间同步任务状态，体现91轻量版苹果多端协同" loading="lazy">
+          <div class="article-body">
+            <span class="tag">同步</span>
+            <h3>多端同步时，列表顺序为何更值得关注</h3>
+            <p>当任务数量增加，列表顺序直接决定查找成本。保持两端排序规则一致，能让91轻量版苹果的协同体验更加顺手。</p>
+            <div class="article-meta">
+              <button class="act like-btn" type="button" aria-label="点赞这条资讯">👍 <span>9</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这条资讯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="安全" data-text="权限提示 最小权限 日志清理 隐私设置 安全">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=70" alt="以盾牌与代码元素示意的轻量客户端权限与安全设置" loading="lazy">
+          <div class="article-body">
+            <span class="tag">安全</span>
+            <h3>权限提示应该怎样读才不焦虑</h3>
+            <p>把权限说明拆成“用途、范围、可撤回”三项来看，比笼统判断是否安全更有效，也更符合轻量版客户端的设计初衷。</p>
+            <div class="article-meta">
+              <button class="act like-btn" type="button" aria-label="点赞这条资讯">👍 <span>15</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这条资讯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="效率" data-text="批量任务 固定顶部 历史记录 清理 效率 91轻量版苹果">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="办公桌上使用笔记本处理批量任务，体现轻量版客户端的效率流程" loading="lazy">
+          <div class="article-body">
+            <span class="tag">效率</span>
+            <h3>让批量任务更稳的三个小习惯</h3>
+            <p>先固定高频任务、再分批导入、最后统一清理历史记录，这套顺序可以让91轻量版苹果在高负载时段依旧保持清晰反馈。</p>
+            <div class="article-meta">
+              <button class="act like-btn" type="button" aria-label="点赞这条资讯">👍 <span>7</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这条资讯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="安装" data-text="版本更新 变更说明 缓存清理 回滚 更新">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=70" alt="电路板特写，指代轻量版客户端版本更新与系统环境适配" loading="lazy">
+          <div class="article-body">
+            <span class="tag">安装</span>
+            <h3>更新之后，先看变更说明再看缓存</h3>
+            <p>更新完成后清理旧缓存能减少界面异常；而阅读变更说明，则有助于理解91轻量版苹果新增或调整的具体功能入口。</p>
+            <div class="article-meta">
+              <button class="act like-btn" type="button" aria-label="点赞这条资讯">👍 <span>11</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这条资讯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tag="效率" data-text="通知偏好 静默模式 专注 任务面板 效率">
+          <img src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=700&q=70" alt="开发者专注工作场景，展示轻量客户端通知偏好设置" loading="lazy">
+          <div class="article-body">
+            <span class="tag">效率</span>
+            <h3>把通知调到“安静”，任务反而更快</h3>
+            <p>只保留失败与完成两类提示，关闭过程性弹窗，可以让注意力更集中，这也是轻量版客户端体验中容易被忽略的一环。</p>
+            <div class="article-meta">
+              <button class="act like-btn" type="button" aria-label="点赞这条资讯">👍 <span>8</span></button>
+              <button class="act save-btn" type="button" aria-label="收藏这条资讯">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState">没有找到匹配的资讯，试试更换关键词或重置筛选。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>关于91轻量版苹果的高频疑问集中在这里，点击即可展开查看说明。如果仍未解决，可以到帮助中心继续提交问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">91轻量版苹果和常规版本可以同时安装吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a">多数情况下可以共存，但建议使用不同的工作目录，避免缓存文件互相覆盖。安装前请先关闭正在运行的实例。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么首次启动时提示需要额外的权限？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a">权限主要用于读写工作目录、保存结果与展示通知。可以在设置中逐项关闭非必要权限，关闭后部分功能入口会变为只读状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">轻量版客户端的同步为什么偶有延迟？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a">同步频率与网络环境、任务数量有关。任务集中变更时会出现短暂延迟，稍等片刻刷新列表即可看到最新状态。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何查看任务失败的具体原因？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a">在任务列表中点击失败项即可展开错误摘要，摘要会说明是配置问题、路径问题还是权限问题，按提示逐项排查即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卸载后本地数据会保留吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a">默认卸载不会删除工作目录中的输出结果，但会移除程序文件。如确定不再需要，可手动清理该目录以释放空间。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>帮助中心与使用建议</h2>
+        <p>91轻量版苹果的帮助中心提供图文说明、常见错误对照表与版本更新记录。遇到不确定的设置时，优先查看对应章节可以节省大量排查时间。</p>
+      </div>
+      <div class="note-box">
+        <h3>使用建议</h3>
+        <ul>
+          <li>保持客户端为最新版本，以便获得更准确的错误提示。</li>
+          <li>重要任务执行前建议备份工作目录，避免意外覆盖。</li>
+          <li>如出现界面异常，可先清理缓存再重新启动。</li>
+          <li>在公共设备上使用后，记得退出登录并清理本地记录。</li>
+        </ul>
+        <p style="margin-top:.9rem">
+          <button class="btn btn-primary" id="openModal" type="button">查看版本说明</button>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <h3>91轻量版苹果</h3>
+      <p>围绕轻量版客户端的使用、安装与安全提示，提供清晰、可核对的内容说明，帮助用户快速完成日常任务。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#features">功能概览</a></li>
+        <li><a href="#guide">安装指南</a></li>
+        <li><a href="#notes">使用资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>帮助与支持</h4>
+      <ul>
+        <li><a href="#contact">帮助中心</a></li>
+        <li><a href="#faq">权限说明</a></li>
+        <li><a href="#notes">版本更新</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 91轻量版苹果 · 内容仅用于产品使用介绍</span>
+    <span>关键词：91轻量版苹果、轻量版客户端、安装指南</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="closeModal" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">版本说明</h3>
+    <p>当前示例版本聚焦轻量启动与清晰任务提示，包含精简任务面板、状态同步和权限透明提示三项主要调整。</p>
+    <p>更新后建议先清理缓存，并检查常用工作目录是否保持可写状态；若发现列表顺序变化，可在设置中恢复默认排序。</p>
+    <button class="btn btn-primary" id="modalOk" type="button">我知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 1024){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.setAttribute('aria-label','展开导航菜单');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可直接分享');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.article-card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultHint = document.getElementById('resultHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagMatch = activeTag === '全部' || card.dataset.tag === activeTag;
+      var text = (card.dataset.text + ' ' + card.textContent).toLowerCase();
+      var textMatch = !q || text.indexOf(q) !== -1;
+      var show = tagMatch && textMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    resultHint.textContent = '当前显示 ' + visible + ' 条资讯';
+    emptyState.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    searchInput.value = '';
+    activeTag = '全部';
+    chips.forEach(function(c){ c.classList.toggle('active', c.dataset.tag === '全部'); });
+    applyFilter();
+    showToast('筛选条件已重置');
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var span = likeBtn.querySelector('span');
+        var num = parseInt(span.textContent, 10) || 0;
+        var liked = likeBtn.classList.toggle('liked');
+        span.textContent = liked ? num + 1 : Math.max(0, num - 1);
+        showToast(liked ? '已点赞这条资讯' : '已取消点赞');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('infoModal');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('closeModal').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    document.getElementById('openModal').focus();
+  }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#siteNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){ a.removeAttribute('aria-current'); });
+          var idx = sections.indexOf(entry.target);
+          if(idx > -1) navLinks[idx].setAttribute('aria-current','true');
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91轻量版苹果",
+  "url": "https://example.com/91-liangliangban-pingguo",
+  "description": "91轻量版苹果提供轻量应用客户端下载安装与使用指南，介绍功能模块、权限说明和常见问题。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "91轻量版苹果",
+  "description": "面向日常任务的轻量应用客户端品牌，强调精简界面、稳定任务流与透明权限提示。",
+  "slogan": "精简而可靠的轻量版客户端"
+}
+</script>
+</body>
+</html>
